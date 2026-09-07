@@ -103,6 +103,10 @@ color:#F8FAFC;
     /* box-shadow: 3px 3px 3px black; */
     
 }
+.btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
 #stopBtn:hover{
      /* background-color:rgb(184, 10, 10) ; */
      /* border-style: groove;
