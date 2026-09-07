@@ -1,0 +1,15 @@
+# Stopwatch
+
+Simple stopwatch web app showing minutes, seconds and centiseconds (min:sec:cs).
+
+## Files
+
+- `index.html`: page structure with timer display and Start, Stop, Reset buttons.
+- `stopwatch.js`: timing logic. Stores `Date.now()` on start and computes elapsed time on each 10ms tick, so the display does not drift. Start is locked while running; Stop pauses and keeps elapsed time; Reset clears it.
+- `stopwatch.css`: layout and styling, including mobile breakpoints.
+
+## Controls
+
+- Start: begins/resumes timing.
+- Stop: pauses timing, keeps the current value.
+- Reset: stops timing and clears the display to `00 : 00 : 00`.
